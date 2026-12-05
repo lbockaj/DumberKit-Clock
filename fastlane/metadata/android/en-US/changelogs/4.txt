@@ -1,0 +1,2 @@
+• Dialog buttons easier to see right at the start
+• No app icon screen while the app starts

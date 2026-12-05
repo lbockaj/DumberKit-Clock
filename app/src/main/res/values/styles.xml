@@ -1,5 +1,17 @@
-<resources>
+<resources xmlns:tools="http://schemas.android.com/tools">
 
-    <style name="AppTheme" parent="AppTheme.Base"/>
+    <!-- no app icon over the whole screen while the app starts (Android 12+ splash), only the background; the
+         launcher opens SplashActivity (it routes alarm, timer and notification intents), so its theme too -->
+    <style name="AppTheme" parent="AppTheme.Base">
+        <item name="android:windowSplashScreenAnimatedIcon" tools:targetApi="31">@android:color/transparent</item>
+        <item name="android:windowSplashScreenBackground" tools:targetApi="31">@color/dpad_splash_background</item>
+    </style>
+
+    <style name="SplashTheme" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:windowSplashScreenAnimatedIcon" tools:targetApi="31">@android:color/transparent</item>
+        <item name="android:windowSplashScreenBackground" tools:targetApi="31">@color/dpad_splash_background</item>
+    </style>
 
 </resources>

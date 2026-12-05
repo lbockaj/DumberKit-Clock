@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.2] - 2026-12-05
+### Fixed
+- A dialog opened right at the start (e.g. a permission request) shows the focused button right away; the frame of the
+  focused dialog button has the app's color
+### Changed
+- No app icon over the whole screen while the app starts
+
 ## [1.0.1] - 2026-10-16
 ### Fixed
 - The warning "You are using a fake version of the app", which Commons showed now and then, no longer shows up
